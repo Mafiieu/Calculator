@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+}
+
+.calculator{
+    width: 100px;
+}
+.keys{
+display: flex;
+flex-wrap: wrap;
+}
+.operator{
+    width: 25%;
+    text-align: center;
+}
+.number{
+    width: 25%;
+}
+.zero{
+width: 50%;
+}
+.point {
+    width: 25%;
+}
+
+.clear , .equal {
+    width: 50%;
+}
+.display{
+    height:30px;
+}
